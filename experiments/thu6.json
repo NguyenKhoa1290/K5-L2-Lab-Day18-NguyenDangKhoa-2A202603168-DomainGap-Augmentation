@@ -1,0 +1,25 @@
+{
+  "note": "Lọc bỏ thêm ảnh mưa xám (rain=0), tăng tỉ trọng ảnh thật (real=4), imgsz 640, freeze 6 và 800 bước để bắt vật nhỏ ở xa.",
+  "real": 4,
+  "synth": {"count": 112, "night": 0, "fog": 0, "rain": 0},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 0.8
+  },
+  "offline": {
+    "copies": 2,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 2,
+    "brightness": 0.2,
+    "contrast": 0.2
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 6
+}
